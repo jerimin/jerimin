@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="IFIC Bank PLC — your doorstep bank. Explore accounts, deposits, loans, cards, digital banking and the largest banking network in Bangladesh." />
+  <title>IFIC Bank PLC — Your Doorstep Bank</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ===== Utility / Top Bar ===== -->
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <ul class="topbar__links">
+        <li><a href="#">Investors' Corner</a></li>
+        <li><a href="#">Exchange Rates</a></li>
+        <li><a href="#">Schedule of Charges</a></li>
+        <li><a href="#">Downloads</a></li>
+        <li><a href="#">News &amp; Events</a></li>
+        <li><a href="#">Notice Board</a></li>
+        <li><a href="#">Career</a></li>
+        <li><a href="#">Financial Literacy</a></li>
+      </ul>
+      <div class="topbar__right">
+        <div class="topbar__social" aria-label="Social media">
+          <a href="#" aria-label="Facebook" title="Facebook">
+            <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path fill="currentColor" d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.77-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12Z"/></svg>
+          </a>
+          <a href="#" aria-label="Twitter" title="Twitter">
+            <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path fill="currentColor" d="M18.9 2.5h3.3l-7.2 8.2 8.5 11.3h-6.7l-5.2-6.9-6 6.9H1.6l7.7-8.8L1.1 2.5h6.8l4.7 6.3 6.3-6.3Zm-1.2 17.9h1.8L7.1 4.4H5.2l12.5 16Z"/></svg>
+          </a>
+          <a href="#" aria-label="LinkedIn" title="LinkedIn">
+            <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.13 1.45-2.13 2.94v5.67H9.35V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14ZM7.12 20.45H3.55V9h3.57v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg>
+          </a>
+        </div>
+        <a class="topbar__lang" href="#">বাংলা</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== Header / Navigation ===== -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a class="brand" href="index.html" aria-label="IFIC Bank home">
+        <span class="brand__mark" aria-hidden="true">IFIC</span>
+        <span class="brand__text">
+          <strong>IFIC Bank</strong>
+          <small>Your Doorstep Bank</small>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu">
+          <span></span><span></span><span></span>
+          <span class="sr-only">Menu</span>
+        </button>
+        <ul class="nav__menu" id="navMenu">
+          <li class="has-dropdown">
+            <a href="#">Personal <svg class="caret" viewBox="0 0 10 6" width="10" height="6" aria-hidden="true"><path fill="currentColor" d="M0 0h10L5 6z"/></svg></a>
+            <ul class="dropdown">
+              <li><a href="#">IFIC Aamar Account</a></li>
+              <li><a href="#">IFIC Shohoj Account</a></li>
+              <li><a href="#">IFIC Aamar Bhobishawt</a></li>
+              <li><a href="#">IFIC Aamar Bari</a></li>
+              <li><a href="#">Monthly Income Scheme (MIS)</a></li>
+              <li><a href="#">Cards</a></li>
+            </ul>
+          </li>
+          <li class="has-dropdown">
+            <a href="#">SME <svg class="caret" viewBox="0 0 10 6" width="10" height="6" aria-hidden="true"><path fill="currentColor" d="M0 0h10L5 6z"/></svg></a>
+            <ul class="dropdown">
+              <li><a href="#">SME Loans</a></li>
+              <li><a href="#">SME Deposits</a></li>
+              <li><a href="#">Women Entrepreneurs</a></li>
+            </ul>
+          </li>
+          <li class="has-dropdown">
+            <a href="#">Corporate <svg class="caret" viewBox="0 0 10 6" width="10" height="6" aria-hidden="true"><path fill="currentColor" d="M0 0h10L5 6z"/></svg></a>
+            <ul class="dropdown">
+              <li><a href="#">Corporate Finance</a></li>
+              <li><a href="#">Trade Finance</a></li>
+              <li><a href="#">Cash Management</a></li>
+            </ul>
+          </li>
+          <li class="has-dropdown">
+            <a href="#">Digital Banking <svg class="caret" viewBox="0 0 10 6" width="10" height="6" aria-hidden="true"><path fill="currentColor" d="M0 0h10L5 6z"/></svg></a>
+            <ul class="dropdown">
+              <li><a href="#">IFIC Aamar Bank App</a></li>
+              <li><a href="#">Internet Banking</a></li>
+              <li><a href="#">QR Payment</a></li>
+            </ul>
+          </li>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__cta">
+        <a class="pill pill--ghost" href="tel:16255" title="Call Center">
+          <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.9 15.9 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.4.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.4 0 .8-.2 1l-2.3 2.2Z"/></svg>
+          16255
+        </a>
+        <a class="pill pill--solid" href="#apply">Apply Now</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ===== Hero Slider ===== -->
+    <section class="hero" aria-label="Highlights" aria-roledescription="carousel">
+      <div class="hero__track" id="heroTrack">
+        <article class="slide slide--1" aria-roledescription="slide">
+          <div class="container slide__content">
+            <p class="slide__eyebrow">IFIC Aamar Account</p>
+            <h1 class="slide__title">One account.<br />Deposit &amp; overdraft together.</h1>
+            <p class="slide__desc">A unique transactional account where both deposit and overdraft facilities are enabled in a single account — banking made simple for everyone.</p>
+            <div class="slide__actions">
+              <a class="pill pill--solid" href="#products">Open an Account</a>
+              <a class="pill pill--outline" href="#rates">Check Rates</a>
+            </div>
+          </div>
+        </article>
+        <article class="slide slide--2" aria-roledescription="slide">
+          <div class="container slide__content">
+            <p class="slide__eyebrow">IFIC Aamar Bhobishawt</p>
+            <h1 class="slide__title">Save today,<br />secure tomorrow.</h1>
+            <p class="slide__desc">Our flagship savings scheme provides one of the best and most well-rounded ways to grow your money for the future.</p>
+            <div class="slide__actions">
+              <a class="pill pill--solid" href="#products">Start Saving</a>
+              <a class="pill pill--outline" href="#emi">EMI Calculator</a>
+            </div>
+          </div>
+        </article>
+        <article class="slide slide--3" aria-roledescription="slide">
+          <div class="container slide__content">
+            <p class="slide__eyebrow">Largest Banking Network</p>
+            <h1 class="slide__title">Banking in<br />your neighbourhood.</h1>
+            <p class="slide__desc">With over 1,400 branches and Uposhakhas across the country, IFIC Bank brings services right to your doorstep.</p>
+            <div class="slide__actions">
+              <a class="pill pill--solid" href="#network">Find a Branch</a>
+              <a class="pill pill--outline" href="#help">Get a Call Back</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <button class="hero__nav hero__nav--prev" id="heroPrev" aria-label="Previous slide">
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M15.4 7.4 14 6l-6 6 6 6 1.4-1.4-4.6-4.6z"/></svg>
+      </button>
+      <button class="hero__nav hero__nav--next" id="heroNext" aria-label="Next slide">
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M8.6 16.6 10 18l6-6-6-6-1.4 1.4 4.6 4.6z"/></svg>
+      </button>
+      <div class="hero__dots" id="heroDots" role="tablist" aria-label="Choose slide"></div>
+    </section>
+
+    <!-- ===== Quick Access Bar ===== -->
+    <section class="quicklinks" aria-label="Quick access">
+      <div class="container quicklinks__grid">
+        <a class="quick" href="#rates">
+          <span class="quick__icon">
+            <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="currentColor" d="M3 3h18v2H3V3Zm2 4h14v14H5V7Zm2 2v3h4V9H7Zm6 0v3h4V9h-4Zm-6 5v3h4v-3H7Zm6 0v3h4v-3h-4Z"/></svg>
+          </span>
+          <span class="quick__label">Deposit Rates</span>
+        </a>
+        <a class="quick" href="#emi">
+          <span class="quick__icon">
+            <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="currentColor" d="M7 2h10a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Zm0 4v3h10V6H7Zm0 5v2h3v-2H7Zm5 0v2h3v-2h-3Zm-5 4v2h3v-2H7Zm5 0v2h3v-2h-3Z"/></svg>
+          </span>
+          <span class="quick__label">EMI Calculator</span>
+        </a>
+        <a class="quick" href="#">
+          <span class="quick__icon">
+            <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="currentColor" d="M3 6h18v12H3V6Zm2 2v2h14V8H5Zm0 4v4h9v-4H5Zm11 0v4h3v-4h-3Z"/></svg>
+          </span>
+          <span class="quick__label">Cards</span>
+        </a>
+        <a class="quick" href="#network">
+          <span class="quick__icon">
+            <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg>
+          </span>
+          <span class="quick__label">Branch / ATM</span>
+        </a>
+        <a class="quick" href="#">
+          <span class="quick__icon">
+            <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="currentColor" d="M12 3 4 6v6c0 5 3.4 8.7 8 9 4.6-.3 8-4 8-9V6l-8-3Zm-1 13-3.5-3.5 1.4-1.4L11 13.2l4.1-4.1 1.4 1.4L11 16Z"/></svg>
+          </span>
+          <span class="quick__label">Digital Banking</span>
+        </a>
+        <a class="quick" href="#help">
+          <span class="quick__icon">
+            <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.9 15.9 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.4.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.4 0 .8-.2 1l-2.3 2.2Z"/></svg>
+          </span>
+          <span class="quick__label">Contact Us</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ===== About / We Are IFIC ===== -->
+    <section class="about" id="about">
+      <div class="container about__grid">
+        <div class="about__media" aria-hidden="true">
+          <div class="about__badge">
+            <span class="about__badge-num">Since 1976</span>
+            <span class="about__badge-txt">Trusted for generations</span>
+          </div>
+        </div>
+        <div class="about__body">
+          <p class="eyebrow">IFIC Bank</p>
+          <h2 class="section-title">We are IFIC</h2>
+          <p>IFIC Bank PLC is a banking company incorporated in the People's Republic of Bangladesh with limited liability. It was set up at the instance of the Government in 1976 as a joint venture between the Government of Bangladesh and sponsors in the private sector, with the objective of working as a finance company within the country and setting up joint-venture banks and financial institutions abroad.</p>
+          <p>In 1983, when the Government allowed banks in the private sector, IFIC was converted into a full-fledged commercial bank — and has since grown into one of the country's most trusted names in banking.</p>
+          <a class="pill pill--solid" href="#">Read More</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Products ===== -->
+    <section class="products" id="products">
+      <div class="container">
+        <p class="eyebrow center">Our Products</p>
+        <h2 class="section-title center">Banking that fits your life</h2>
+        <div class="products__grid">
+          <article class="card">
+            <div class="card__top card__top--a"><span>Aamar Account</span></div>
+            <div class="card__body">
+              <h3>IFIC Aamar Account</h3>
+              <p>A unique transactional account where both deposit and overdraft facilities are enabled in a single account.</p>
+              <a class="link-more" href="#">Learn more →</a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card__top card__top--b"><span>Aamar Bhobishawt</span></div>
+            <div class="card__body">
+              <h3>IFIC Aamar Bhobishawt</h3>
+              <p>Our flagship savings scheme provides one of the best and most well-rounded saving plans in the market.</p>
+              <a class="link-more" href="#">Learn more →</a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card__top card__top--c"><span>Monthly Income</span></div>
+            <div class="card__body">
+              <h3>IFIC MIS</h3>
+              <p>The Monthly Income Scheme is a special term deposit offering an attractive monthly return on your investment.</p>
+              <a class="link-more" href="#">Learn more →</a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card__top card__top--d"><span>Aamar Protibeshi</span></div>
+            <div class="card__body">
+              <h3>IFIC Aamar Protibeshi</h3>
+              <p>Through our "Neighbourhood Banking" project, IFIC has established over 1,200 Uposhakhas across the country.</p>
+              <a class="link-more" href="#">Learn more →</a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card__top card__top--e"><span>Aamar Bank App</span></div>
+            <div class="card__body">
+              <h3>IFIC Aamar Bank</h3>
+              <p>Take complete control of your finances and manage your accounts securely, anywhere, anytime.</p>
+              <a class="link-more" href="#">Learn more →</a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card__top card__top--f"><span>Aamar Bari</span></div>
+            <div class="card__body">
+              <h3>IFIC Aamar Bari</h3>
+              <p>Make owning your dream home a reality with a home loan built around your needs and repayment comfort.</p>
+              <a class="link-more" href="#">Learn more →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Stats Counter ===== -->
+    <section class="stats" id="network" aria-label="IFIC Bank in numbers">
+      <div class="container stats__grid">
+        <div class="stat"><span class="stat__num" data-target="47">0</span><span class="stat__label">Years</span></div>
+        <div class="stat"><span class="stat__num" data-target="46">0</span><span class="stat__label">ATM</span></div>
+        <div class="stat"><span class="stat__num" data-target="188">0</span><span class="stat__label">Branches</span></div>
+        <div class="stat"><span class="stat__num" data-target="1220">0</span><span class="stat__label">Uposhakha</span></div>
+        <div class="stat"><span class="stat__num" data-target="1390918">0</span><span class="stat__label">Happy Clients</span></div>
+      </div>
+    </section>
+
+    <!-- ===== Service / Unbounded ===== -->
+    <section class="service">
+      <div class="container service__grid">
+        <div class="service__body">
+          <p class="eyebrow">Service</p>
+          <h2 class="section-title">Unbounded</h2>
+          <p>Customer satisfaction is the priority of IFIC Bank. We have undertaken time-tested and robust initiatives to meet and surpass our customers' expectations. Our motto is to reach out to customers 24/7 to make banking easy and pleasant — through our time-honoured branch presence as well as our digital platforms.</p>
+          <p>We are opening banking booths in your neighbourhood and extending our hands through a robust digital platform and a 24/7 interactive Customer Care Centre. With need-based products like IFIC Aamar Account, IFIC Aamar Bari and IFIC Aamar Bhobishawt, we are committed to being around you, all the time, to deliver an unbounded banking experience.</p>
+        </div>
+        <ul class="service__list">
+          <li><span class="tick" aria-hidden="true">✓</span> 24/7 Customer Care Centre</li>
+          <li><span class="tick" aria-hidden="true">✓</span> One-Stop Service Model</li>
+          <li><span class="tick" aria-hidden="true">✓</span> Neighbourhood banking booths</li>
+          <li><span class="tick" aria-hidden="true">✓</span> Secure digital banking platform</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== EMI Calculator ===== -->
+    <section class="emi" id="emi">
+      <div class="container emi__grid">
+        <div class="emi__intro">
+          <p class="eyebrow">Plan Ahead</p>
+          <h2 class="section-title">EMI Calculator</h2>
+          <p>Estimate your monthly instalment before you apply. Adjust the loan amount, interest rate and tenure to see what fits your budget.</p>
+        </div>
+        <form class="emi__card" id="emiForm" novalidate>
+          <div class="field">
+            <label for="loanAmount">Loan Amount (Tk.)</label>
+            <input type="number" id="loanAmount" value="1000000" min="10000" step="10000" inputmode="numeric" />
+          </div>
+          <div class="field">
+            <label for="interestRate">Interest Rate (% per year)</label>
+            <input type="number" id="interestRate" value="9" min="0" max="40" step="0.1" inputmode="decimal" />
+          </div>
+          <div class="field">
+            <label for="tenure">Tenure (months)</label>
+            <input type="number" id="tenure" value="60" min="1" max="360" step="1" inputmode="numeric" />
+          </div>
+          <div class="emi__result">
+            <div class="emi__result-row"><span>Monthly EMI</span><strong id="emiMonthly">Tk. 0</strong></div>
+            <div class="emi__result-row"><span>Total Interest</span><strong id="emiInterest">Tk. 0</strong></div>
+            <div class="emi__result-row"><span>Total Payable</span><strong id="emiTotal">Tk. 0</strong></div>
+          </div>
+          <p class="emi__note">Indicative figures only. Actual terms are subject to bank approval.</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- ===== Rates ===== -->
+    <section class="rates" id="rates">
+      <div class="container">
+        <p class="eyebrow center">Deposit Rates</p>
+        <h2 class="section-title center">IFIC Aamar Account interest rates</h2>
+        <div class="rates__table-wrap">
+          <table class="rates__table">
+            <thead>
+              <tr><th scope="col">Balance Slab</th><th scope="col">Interest Rate</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Less than Tk. 25,000</td><td>0.00%</td></tr>
+              <tr><td>Tk. 25,000 to Tk. 5,00,000</td><td>4.00%</td></tr>
+              <tr><td>Tk. 5,00,001 to Tk. 20,00,000</td><td>5.00%</td></tr>
+              <tr><td>Tk. 20,00,001 to Tk. 50,00,000</td><td>5.50%</td></tr>
+              <tr><td>Above Tk. 50,00,000</td><td>6.00%</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="rates__cta"><a class="pill pill--outline" href="#">View All Rates</a></p>
+      </div>
+    </section>
+
+    <!-- ===== News ===== -->
+    <section class="news">
+      <div class="container">
+        <p class="eyebrow center">Media</p>
+        <h2 class="section-title center">Fresh News</h2>
+        <div class="news__grid">
+          <article class="news-card">
+            <div class="news-card__img news-card__img--1" aria-hidden="true"></div>
+            <div class="news-card__body">
+              <time class="news-card__date">30 November 2024</time>
+              <h3>IFIC Bank hosts "Largest Banking Network Business Conference" for Rajshahi and Rangpur zones</h3>
+              <p>IFIC Bank PLC, the largest banking network in the country with over 1,400 branches and sub-branches, brought together employees from 22 branches and 166 sub-branches.</p>
+              <a class="link-more" href="#">Read More →</a>
+            </div>
+          </article>
+          <article class="news-card">
+            <div class="news-card__img news-card__img--2" aria-hidden="true"></div>
+            <div class="news-card__body">
+              <time class="news-card__date">28 November 2024</time>
+              <h3>IFIC Aamar Bank App introduces QR-based cashless payment facility</h3>
+              <p>As part of its commitment to a cashless future, IFIC Bank has integrated a QR payment facility into its digital banking channel, the IFIC Aamar Bank App.</p>
+              <a class="link-more" href="#">Read More →</a>
+            </div>
+          </article>
+          <article class="news-card">
+            <div class="news-card__img news-card__img--3" aria-hidden="true"></div>
+            <div class="news-card__body">
+              <time class="news-card__date">25 November 2024</time>
+              <h3>Empowering women in tech: IFIC Bank drives change in Khulna</h3>
+              <p>Under its "Stand Beside Women in Tech Advancement" campaign, IFIC Bank donated desktop computers and educational materials to schools in Khulna.</p>
+              <a class="link-more" href="#">Read More →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Help / Contact CTA ===== -->
+    <section class="help" id="help">
+      <div class="container help__inner">
+        <div>
+          <h2 class="section-title">We are here to help you</h2>
+          <p>We're here 24/7 to help you. Do you have any queries?</p>
+        </div>
+        <div class="help__contacts">
+          <a class="help__contact" href="mailto:info@ificbankbd.com">
+            <span class="help__contact-label">Email</span>
+            <span class="help__contact-value">info@ificbankbd.com</span>
+          </a>
+          <a class="help__contact" href="tel:16255">
+            <span class="help__contact-label">Customer Service</span>
+            <span class="help__contact-value">16255 · (+88) 09666716255</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Newsletter ===== -->
+    <section class="newsletter" id="apply">
+      <div class="container newsletter__inner">
+        <div class="newsletter__text">
+          <h2>Sign up for the IFIC Bank Newsletter</h2>
+          <p>Get the latest IFIC Bank news and offers delivered to your inbox.</p>
+        </div>
+        <form class="newsletter__form" id="newsletterForm" novalidate>
+          <label class="sr-only" for="newsletterEmail">Email address</label>
+          <input type="email" id="newsletterEmail" placeholder="Enter your email address" required />
+          <button type="submit" class="pill pill--solid">Subscribe</button>
+        </form>
+        <p class="newsletter__msg" id="newsletterMsg" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__col footer__col--brand">
+        <a class="brand brand--footer" href="index.html" aria-label="IFIC Bank home">
+          <span class="brand__mark" aria-hidden="true">IFIC</span>
+          <span class="brand__text"><strong>IFIC Bank</strong><small>Your Doorstep Bank</small></span>
+        </a>
+        <p>IFIC Bank PLC — a banking company incorporated in Bangladesh, serving customers with the country's largest banking network since 1976.</p>
+        <div class="footer__social">
+          <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.77-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12Z"/></svg></a>
+          <a href="#" aria-label="Twitter"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M18.9 2.5h3.3l-7.2 8.2 8.5 11.3h-6.7l-5.2-6.9-6 6.9H1.6l7.7-8.8L1.1 2.5h6.8l4.7 6.3 6.3-6.3Zm-1.2 17.9h1.8L7.1 4.4H5.2l12.5 16Z"/></svg></a>
+          <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.13 1.45-2.13 2.94v5.67H9.35V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14ZM7.12 20.45H3.55V9h3.57v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg></a>
+        </div>
+      </div>
+      <div class="footer__col">
+        <h4>Personal</h4>
+        <ul>
+          <li><a href="#">Aamar Account</a></li>
+          <li><a href="#">Shohoj Account</a></li>
+          <li><a href="#">Aamar Bhobishawt</a></li>
+          <li><a href="#">Aamar Bari</a></li>
+          <li><a href="#">Cards</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#">Investors' Corner</a></li>
+          <li><a href="#">Exchange Rates</a></li>
+          <li><a href="#">Schedule of Charges</a></li>
+          <li><a href="#">Downloads</a></li>
+          <li><a href="#">Careers</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>Get in Touch</h4>
+        <ul class="footer__contact">
+          <li>Call: <a href="tel:16255">16255</a></li>
+          <li>Overseas: <a href="tel:+8809666716255">(+88) 09666716255</a></li>
+          <li>Email: <a href="mailto:info@ificbankbd.com">info@ificbankbd.com</a></li>
+          <li>Head Office: Dhaka, Bangladesh</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bar">
+      <div class="container footer__bar-inner">
+        <p>© <span id="year">2024</span> IFIC Bank PLC. All rights reserved.</p>
+        <ul class="footer__legal">
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms &amp; Conditions</a></li>
+          <li><a href="#">Sitemap</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="footer__disclaimer container">This is an unofficial demonstration recreation of the IFIC Bank homepage built for design and educational purposes. It is not affiliated with or endorsed by IFIC Bank PLC.</p>
+  </footer>
+
+  <!-- ===== Floating Chatbot Widget ===== -->
+  <div class="chatbot" id="chatbot">
+    <button class="chatbot__toggle" id="chatbotToggle" aria-expanded="false" aria-controls="chatbotPanel">
+      <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M12 3c5 0 9 3.36 9 7.5S17 18 12 18a10.6 10.6 0 0 1-3-.42L4 19l1.13-3.4A6.9 6.9 0 0 1 3 10.5C3 6.36 7 3 12 3Z"/></svg>
+      <span class="sr-only">Chat with IFIC Aamar Bondhu</span>
+    </button>
+    <div class="chatbot__panel" id="chatbotPanel" hidden>
+      <div class="chatbot__head">
+        <span class="chatbot__avatar" aria-hidden="true">IFIC</span>
+        <div>
+          <strong>IFIC Aamar Bondhu</strong>
+          <small>Typically replies instantly</small>
+        </div>
+        <button class="chatbot__close" id="chatbotClose" aria-label="Close chat">✕</button>
+      </div>
+      <div class="chatbot__body" id="chatbotBody">
+        <div class="bubble bubble--bot">Hi! I'm IFIC Aamar Bondhu 🤖. How can I help you today?</div>
+        <div class="chatbot__quick">
+          <button type="button" data-q="How do I open an account?">Open an account</button>
+          <button type="button" data-q="What are the deposit rates?">Deposit rates</button>
+          <button type="button" data-q="Where is the nearest branch?">Find a branch</button>
+        </div>
+      </div>
+      <form class="chatbot__input" id="chatbotForm">
+        <label class="sr-only" for="chatbotText">Type your message</label>
+        <input type="text" id="chatbotText" placeholder="Type a message…" autocomplete="off" />
+        <button type="submit" aria-label="Send">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M2 21l21-9L2 3v7l15 2-15 2z"/></svg>
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <button class="to-top" id="toTop" aria-label="Back to top" hidden>
+    <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 6l-8 8 1.4 1.4L12 8.8l6.6 6.6L20 14z"/></svg>
+  </button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
