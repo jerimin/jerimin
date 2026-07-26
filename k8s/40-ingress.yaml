@@ -1,0 +1,33 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: ific-bank-web
+  namespace: ific-bank
+  labels:
+    app.kubernetes.io/name: ific-bank
+    app.kubernetes.io/component: web
+  annotations:
+    # Plain HTTP for the internal POC. Add TLS (see the `tls:` block below) once
+    # you have an internal CA / cert-manager issuer.
+    nginx.ingress.kubernetes.io/ssl-redirect: "false"
+    nginx.ingress.kubernetes.io/proxy-body-size: "10m"
+spec:
+  ingressClassName: nginx
+  rules:
+    # Change this host to whatever internal DNS name you point at the ingress
+    # controller's (internal Octavia) load-balancer VIP.
+    - host: ific-bank.k8s.internal
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: ific-bank-web
+                port:
+                  number: 80
+  # --- Enable once an internal certificate is available -----------------------
+  # tls:
+  #   - hosts:
+  #       - ific-bank.k8s.internal
+  #     secretName: ific-bank-tls

@@ -1,0 +1,33 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+
+# Core resources — apply the whole app with:  kubectl apply -k k8s/
+resources:
+  - 00-namespace.yaml
+  - 10-configmap-content.yaml
+  - 11-configmap-nginx.yaml
+  - 20-deployment.yaml
+  - 30-service.yaml
+  - 40-ingress.yaml
+  - 50-hpa.yaml
+  - 51-pdb.yaml
+  # Optional — uncomment to enable:
+  # - 60-networkpolicy.yaml
+  # - 70-storage.yaml
+
+# ---------------------------------------------------------------------------
+# Prefer content managed straight from the source files? Delete
+# 10-configmap-content.yaml from `resources` above and uncomment this block.
+# Kustomize then builds the ConfigMap from the real repo files and appends a
+# content hash to its name, so pods auto-roll on every change.
+#
+# configMapGenerator:
+#   - name: ific-bank-content
+#     files:
+#       - index.html=../index.html
+#       - styles.css=../css/styles.css
+#       - main.js=../js/main.js
+#
+# (The Deployment already maps those keys into index.html, css/styles.css and
+#  js/main.js via the volume `items:` list.)
+# ---------------------------------------------------------------------------

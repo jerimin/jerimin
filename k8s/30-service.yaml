@@ -1,0 +1,20 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: ific-bank-web
+  namespace: ific-bank
+  labels:
+    app.kubernetes.io/name: ific-bank
+    app.kubernetes.io/component: web
+spec:
+  # ClusterIP is correct here: external exposure is handled by the ingress
+  # controller (whose own Service is the Octavia load balancer). No per-app LB.
+  type: ClusterIP
+  selector:
+    app.kubernetes.io/name: ific-bank
+    app.kubernetes.io/component: web
+  ports:
+    - name: http
+      port: 80
+      targetPort: http
+      protocol: TCP

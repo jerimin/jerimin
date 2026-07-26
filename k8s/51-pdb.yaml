@@ -1,0 +1,15 @@
+apiVersion: policy/v1
+kind: PodDisruptionBudget
+metadata:
+  name: ific-bank-web
+  namespace: ific-bank
+  labels:
+    app.kubernetes.io/name: ific-bank
+    app.kubernetes.io/component: web
+spec:
+  # Keep at least 2 pods serving during node drains / voluntary disruptions.
+  minAvailable: 2
+  selector:
+    matchLabels:
+      app.kubernetes.io/name: ific-bank
+      app.kubernetes.io/component: web

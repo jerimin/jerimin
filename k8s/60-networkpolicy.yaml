@@ -1,0 +1,59 @@
+# Optional hardening — enforced by Cilium (standard Kubernetes NetworkPolicy).
+# It keeps the "internal only" promise at L3/L4: the web pods accept traffic
+# ONLY from the ingress-nginx controller, and can only do DNS egress.
+#
+# Verify the ingress controller namespace name/label before applying:
+#   kubectl get ns --show-labels | grep ingress
+# Adjust the namespaceSelector below if yours differs (e.g. ingress-nginx).
+---
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: default-deny-ingress
+  namespace: ific-bank
+spec:
+  podSelector: {}
+  policyTypes:
+    - Ingress
+---
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: allow-from-ingress-controller
+  namespace: ific-bank
+spec:
+  podSelector:
+    matchLabels:
+      app.kubernetes.io/name: ific-bank
+      app.kubernetes.io/component: web
+  policyTypes:
+    - Ingress
+  ingress:
+    - from:
+        - namespaceSelector:
+            matchLabels:
+              kubernetes.io/metadata.name: ingress-nginx
+      ports:
+        - protocol: TCP
+          port: 8080
+---
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: allow-dns-egress
+  namespace: ific-bank
+spec:
+  podSelector:
+    matchLabels:
+      app.kubernetes.io/name: ific-bank
+      app.kubernetes.io/component: web
+  policyTypes:
+    - Egress
+  egress:
+    - to:
+        - namespaceSelector: {}
+      ports:
+        - protocol: UDP
+          port: 53
+        - protocol: TCP
+          port: 53

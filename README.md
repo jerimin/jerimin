@@ -39,6 +39,20 @@ Colour palette approximating IFIC's identity: deep red `#E2211C`, dark red
 └── README.md
 ```
 
+## Deploying to Kubernetes
+
+A complete, scalable, **internal-only** Kubernetes deployment for Virtuozzo
+Hybrid Infrastructure (Cilium CNI, Octavia LB, nginx ingress, Cinder + NFS RWX
+CSI) lives in [`k8s/`](k8s/README.md). It serves the site from a ConfigMap on
+stock unprivileged-nginx pods (no registry needed), with a Deployment, HPA
+(3→12), PDB, internal ingress, and optional NetworkPolicy and CSI demos.
+
+```bash
+kubectl apply -k k8s/
+```
+
+See [`k8s/README.md`](k8s/README.md) for the full guide.
+
 ## Running locally
 
 No build step or dependencies. Either open `index.html` directly in a browser,

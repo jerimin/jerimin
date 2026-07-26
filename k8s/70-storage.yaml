@@ -1,0 +1,79 @@
+# =============================================================================
+# OPTIONAL — CSI demonstration for the Virtuozzo / OpenStack stack.
+#
+# The static site does NOT need persistent storage (its content ships in a
+# ConfigMap). These objects exist purely to exercise your CSI drivers during
+# the POC and are NOT wired into the Deployment by default.
+#
+# 1) Cinder block (RWO) — for stateful add-ons (a DB, a metrics store, etc.).
+# 2) NFS RWX (ReadWriteMany) — a single volume shared by every web replica,
+#    handy for shared downloads/uploads/assets.
+#
+# IMPORTANT: your cluster very likely already has StorageClasses provisioned.
+# Run `kubectl get storageclass` first and reuse the existing names instead of
+# creating duplicates. The provisioner names below are the common defaults —
+# confirm them against your install.
+# =============================================================================
+---
+apiVersion: storage.k8s.io/v1
+kind: StorageClass
+metadata:
+  name: cinder-block
+  labels:
+    app.kubernetes.io/part-of: ific-bank
+# Cinder CSI — block volumes, ReadWriteOnce.
+provisioner: cinder.csi.openstack.org
+parameters:
+  # availability: nova
+  # type: <your-cinder-volume-type>
+reclaimPolicy: Delete
+allowVolumeExpansion: true
+volumeBindingMode: WaitForFirstConsumer
+---
+apiVersion: storage.k8s.io/v1
+kind: StorageClass
+metadata:
+  name: nfs-rwx
+  labels:
+    app.kubernetes.io/part-of: ific-bank
+# NFS RWX. On OpenStack this is usually the Manila CSI (manila.csi.openstack.org
+# with the NFS backend); some clusters use a standalone nfs provisioner instead.
+# Set this to match YOUR driver.
+provisioner: manila.csi.openstack.org
+parameters:
+  # type: default          # Manila share type
+  # csi.storage.k8s.io/provisioner-secret-name: ...
+reclaimPolicy: Delete
+allowVolumeExpansion: true
+volumeBindingMode: Immediate
+---
+# Shared RWX volume — demonstrates one NFS share mounted by all replicas at once.
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: ific-bank-shared
+  namespace: ific-bank
+  labels:
+    app.kubernetes.io/name: ific-bank
+    app.kubernetes.io/component: shared-assets
+spec:
+  accessModes:
+    - ReadWriteMany
+  storageClassName: nfs-rwx
+  resources:
+    requests:
+      storage: 2Gi
+# -----------------------------------------------------------------------------
+# To mount this shared RWX volume into the web pods, add to 20-deployment.yaml:
+#
+#   containers[].volumeMounts:
+#     - name: shared
+#       mountPath: /usr/share/nginx/html/shared
+#   volumes:
+#     - name: shared
+#       persistentVolumeClaim:
+#         claimName: ific-bank-shared
+#
+# Then anything written to the share is served at http://<host>/shared/ from
+# every replica simultaneously — a clean RWX proof point.
+# -----------------------------------------------------------------------------
